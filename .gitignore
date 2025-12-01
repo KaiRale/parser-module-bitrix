@@ -1,0 +1,13 @@
+/bitrix/backup/
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/html_pages/
+/bitrix/tmp/
+/upload/
+/local/templates/.default/
+.idea/
+*.iml
+.DS_Store
+Thumbs.db
+*.log
